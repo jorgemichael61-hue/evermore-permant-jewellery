@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evermore Permanent Jewellery</title>
+<meta name="claude:search" content="Website preview for a permanent jewellery studio in Northampton: welded chains, engraving, memorial and ashes jewellery, an online shop with personalisation, gift vouchers and appointment booking, plus a STRUNG letter-bead keyring builder. Ivory, sand and orange-red brand with cinematic scroll animations and page transitions. Similar to a boutique jewellery e-commerce site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=League+Spartan:wght@600;700;800&family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&family=Great+Vibes&family=Cormorant+Garamond:wght@600&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f4ec;--ink:#242424;--soft:#efe8da;--sand:#e8dcc5;--line:#ddd2bf;--mut:#625a50;--red:#f04424;--gold:#c99a3b;--card:#fdfbf9;--iv:#fdfbf9}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;line-height:1.05;margin:0 0 .4em;letter-spacing:-.02em}h1{font-size:clamp(40px,8vw,96px);font-weight:800}h2{font-size:clamp(32px,5vw,56px);font-weight:600}h3{font-size:22px;font-weight:500}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}.dot{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 28px;border-radius:0;text-transform:uppercase;letter-spacing:.14em;background:var(--red);color:var(--iv);font:500 14px Montserrat,sans-serif;--x: 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s,background .3s}.btn:hover{transform:translateY(-2px);background:var(--sand);color:var(--ink)}.btn.r{background:var(--red);color:#fff}.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;min-height:48px}label{font-weight:600;font-size:14px;display:block;margin:14px 0 6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;height:72px}
+.logo{font:500 26px Montserrat,sans-serif;text-decoration:none;letter-spacing:.02em;line-height:1}.logo small{display:block;font:500 7.5px Montserrat;letter-spacing:.42em;margin-top:4px}
+nav.main{display:flex;gap:22px;margin-left:auto;font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif}nav.main a{text-decoration:none;position:relative}nav.main a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--red);transition:width .3s}nav.main a:hover::after,nav.main a.on::after{width:100%}
+.ic{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:none;color:var(--ink);cursor:pointer;position:relative}.ic b{position:absolute;top:4px;right:2px;background:var(--red);color:#fff;font:700 11px Inter;border-radius:99px;padding:1px 6px}
+#burger{display:none}
+@media(max-width:1000px){nav.main{display:none}#burger{display:grid;margin-left:auto}}
+#menu{position:fixed;inset:0;z-index:60;background:var(--red);color:var(--iv);padding:90px 28px 40px;overflow:auto;clip-path:circle(0 at calc(100% - 40px) 36px);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}#menu.open{clip-path:circle(150% at calc(100% - 40px) 36px)}
+#menu a{display:block;font:800 clamp(28px,6vw,44px)/1.25 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;text-decoration:none}#menu a:hover{color:var(--ink)}#menu .x{position:absolute;top:14px;right:16px;color:var(--iv)}
+#curtain{position:fixed;inset:0;z-index:90;background:var(--red);pointer-events:none;clip-path:circle(0 at 50% 50%)}
+#curtain.go{animation:cur 1s cubic-bezier(.7,0,.3,1)}@keyframes cur{0%{clip-path:circle(0 at 50% 50%)}45%,55%{clip-path:circle(75% at 50% 50%)}100%{clip-path:circle(0 at 50% 50%)}}
+.promo{background:var(--red);color:var(--iv);font:600 13px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;overflow:hidden;white-space:nowrap}.promo div{display:inline-block;padding:9px 0;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="promo" aria-label="Promotions"><div id="promo"></div></div>
+<header><div class="w">
+<a class="logo" href="#home">EVERMORE<span class="dot">.</span><small>PERMANENT JEWELLERY</small></a>
+<nav class="main" id="nav"></nav>
+<button class="ic" id="cartBtn" aria-label="Basket"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h14l-1.5 11h-11z"/><path d="M8 7a3 3 0 016 0"/></svg><b id="cc">0</b></button>
+<button class="ic" id="burger" aria-label="Menu"><svg width="24" height="24" stroke="currentColor" stroke-width="2.2"><path d="M3 7h18M3 13h18M3 19h12"/></svg></button>
+</div></header>
+<div id="menu" aria-hidden="true"><button class="ic x" id="mx" aria-label="Close menu"><svg width="24" height="24" stroke="currentColor" stroke-width="2.2"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="mlinks"></div></div>
+<div id="curtain"></div>
+
+<main id="app">
+
+<!-- HOME -->
+<style>
+.lh{min-height:calc(100svh - 110px);display:grid;place-items:center;position:relative;overflow:hidden}
+.lw{text-align:center;padding:0 16px}.ll{font:500 clamp(54px,13vw,170px)/1 Montserrat,sans-serif;letter-spacing:.01em;position:relative;display:inline-block;clip-path:inset(0 100% 0 0);animation:wipe 1.6s .2s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes wipe{to{clip-path:inset(0 -20% 0 0)}}
+.ldot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--red);margin-left:.04em;transform:translateY(-120vh);animation:drop .9s 1.7s cubic-bezier(.3,1.5,.5,1) forwards}@keyframes drop{to{transform:none}}
+.ls{font:500 clamp(11px,2vw,24px) Montserrat;letter-spacing:.5em;margin-top:.6em;opacity:0;animation:fade 1.2s 2.2s forwards}@keyframes fade{to{opacity:1}}
+.cue{position:absolute;bottom:28px;left:50%;width:2px;height:60px;background:linear-gradient(var(--ink),transparent);animation:cue 2s 2.6s infinite;opacity:0}@keyframes cue{0%{opacity:0;transform:scaleY(0);transform-origin:top}50%{opacity:1;transform:scaleY(1)}100%{opacity:0}}
+.eb{font:500 13px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
+.hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:40px 0 60px}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span i{display:block;font-style:normal;transform:translateY(110%);animation:up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 span:nth-child(2) i{animation-delay:.12s}.hero h1 span:nth-child(3) i{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.tag{display:inline-block;background:var(--red);color:#fff;font:800 clamp(18px,2.4vw,26px) 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;padding:8px 18px;transform:rotate(-2deg);margin:4px 0 24px;opacity:0;animation:pop .8s .7s cubic-bezier(.2,1.6,.4,1) forwards}@keyframes pop{from{opacity:0;transform:rotate(-8deg) scale(.6)}to{opacity:1;transform:rotate(-2deg)}}
+.hpic{position:relative;height:min(78svh,680px);border-radius:300px 300px 24px 24px;overflow:hidden;animation:zin 2.2s cubic-bezier(.2,.7,.2,1)}@keyframes zin{from{clip-path:inset(100% 0 0 0);transform:scale(1.15)}to{clip-path:inset(0);transform:none}}
+.hpic img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);will-change:transform}
+.spark{position:absolute;width:10px;height:10px;background:#fff;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:tw 2.4s infinite}@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.2) rotate(45deg)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.hpic{height:56svh;order:-1}}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:30px 0 90px}
+.svc a{display:block;background:var(--card);color:var(--ink);text-decoration:none;overflow:hidden;border:1px solid var(--line)}.svc a div{padding:20px 22px 24px}.svc a:hover h3{color:var(--red)}
+.svc a figure{margin:0;height:260px;overflow:hidden}.svc a img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.svc a:hover img{transform:scale(1.08)}
+.svc a h3{font-size:24px;margin:6px 0 0;transition:color .3s}.svc a span{color:var(--red)}.svc a span{font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif}
+.att{background:var(--sand);color:var(--ink);padding:100px 0;overflow:hidden}
+.att .row{display:flex;gap:22px;width:max-content;padding:30px 0;animation:lane 55s linear infinite}
+.cp{flex:none;width:min(320px,78vw);aspect-ratio:3/4.4;padding:28px;display:flex;flex-direction:column;position:relative;overflow:hidden;scroll-snap-align:center;transition:transform .5s;background:var(--iv);color:var(--ink);box-shadow:0 30px 50px -35px rgba(60,40,20,.45)}
+.cp h3{font:800 clamp(30px,4vw,40px)/.98 'Inter Tight',sans-serif;letter-spacing:-.035em;margin:0}.cp h3 i{font-style:normal;color:var(--red)}
+.cp .lb{align-self:flex-start;background:var(--red);color:var(--iv);font:800 16px/1.15 'Inter Tight',sans-serif;text-transform:uppercase;padding:10px 14px;margin-top:16px;transform:rotate(-2deg);max-width:85%}
+.cp .ft{margin-top:auto;font:500 18px Montserrat;position:relative;z-index:1}.cp .ft small{display:block;font-size:7px;letter-spacing:.42em}
+.cp figure{margin:18px 0 0;flex:1;min-height:150px;overflow:hidden;position:relative}.cp figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}.cp.in figure img{transform:none}.cp .ft{margin-top:16px}
+.cp.rd{background:var(--red);color:var(--iv)}.cp.rd h3 i{color:var(--ink)}.cp.rd .lb{background:var(--iv);color:var(--red)}.cp.rd .ft span{color:var(--ink)}
+.cp.sd{background:#f3ead8}
+.big{font:800 clamp(44px,11vw,150px)/.95 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding:90px 0}
+.how div b{font:800 64px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;color:var(--red);display:block;line-height:1}
+</style>
+<section class="page" id="p-home">
+<div class="lh">
+ <div class="lw"><div class="ll">EVERMORE<span class="ldot"></span></div><div class="ls">PERMANENT JEWELLERY</div></div>
+ <a class="cue" href="#intro" aria-label="Scroll down"></a>
+</div>
+<div class="w hero" id="intro">
+ <div>
+  <p class="eb rv">Permanent jewellery &amp; engraved keepsakes</p>
+  <h1><span><i>No beige.</i></span><span><i>No boring.</i></span></h1>
+  <div class="tag">Just jewellery with personality.</div>
+  <p style="font-size:18px">A little piece of forever, handmade here in Northampton. Pick your chain, we size it and weld it on. No clasps, no faff, no taking it off.</p>
+  <div class="chips"><a class="btn r" href="#book">Book an appointment</a><a class="btn o" href="#shop">Explore Evermore</a></div>
+ </div>
+ <div class="hpic" id="hpic"><img src="img/wrist.jpg" alt="Three welded gold chains on a wrist in sunlight"><i class="spark" style="top:30%;left:48%"></i><i class="spark" style="top:52%;left:66%;animation-delay:.8s"></i><i class="spark" style="top:70%;left:40%;animation-delay:1.5s"></i></div>
+</div>
+<div class="w"><h2 class="rv">What we do<span class="dot">.</span></h2>
+<div class="svc">
+ <a class="rv" href="#permanent"><figure><img src="img/rings.jpg" alt=""></figure><div><span>Welded on in minutes</span><h3>Permanent jewellery</h3></div></a>
+ <a class="rv" href="#engraving"><figure><img src="img/chain-clover.jpg" alt=""></figure><div><span>Names, dates, handwriting</span><h3>Engraving &amp; personalisation</h3></div></a>
+ <a class="rv" href="#memorial"><figure><img src="img/m-bird.jpg" alt=""></figure><div><span>Keep them close</span><h3>Memorial &amp; ashes</h3></div></a>
+ <a class="rv" href="#parties"><figure><img src="img/stall.jpg" alt=""></figure><div><span>Hen dos, birthdays, teams</span><h3>Parties &amp; events</h3></div></a>
+</div></div>
+<style>
+.st{background:var(--red);color:#f7f4ec;padding:100px 0;overflow:hidden}
+.st .two img{border-radius:0;max-height:560px;object-fit:cover;transition:transform 1.2s}.st .two img:hover{transform:rotate(-2deg) scale(1.03)}
+.stl{font:800 clamp(64px,14vw,180px)/.9 'League Spartan',sans-serif;letter-spacing:-.03em}.stl i{display:inline-block;width:.16em;height:.16em;border-radius:50%;background:#242424;margin-left:.03em}
+.st .btn{background:var(--iv);color:var(--red)}.st .btn:hover{background:var(--sand);color:var(--ink)}
+</style>
+<div class="st"><div class="w"><div class="stl rv">STRUNG<i></i></div><p class="eb rv" style="color:#f7f4ec;opacity:.85">Personalised accessories by Evermore</p>
+<div class="two"><div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><img class="rv" src="img/strung-red.jpg" alt="Cream rope keyring with red STRUNG letter beads"><img class="rv" src="img/strung-black.jpg" alt="Cream rope keyring with black STRUNG letter beads"></div>
+<div class="rv"><h2 style="color:#f7f4ec">Your letters. Your colours. Your creation.</h2><p>Chunky letter-bead keyrings and bag charms on soft rope with a gold clip. Spell a name, a nickname or an inside joke.</p><a class="btn" href="#product-strung">Build yours</a></div></div></div></div>
+<div class="att"><div class="w"><p class="big rv">Can't be arsed<br>with clasps<span class="dot">?</span></p><p class="rv" style="font-size:18px">Neither can we. That's the whole point.</p></div>
+ <div class="row" id="campaign"></div>
+</div>
+<div class="w how">
+ <div class="rv"><b>1</b><h3>Pick your chain</h3><p>Gold-filled, sterling silver or solid gold. Add a charm or birthstone if you fancy.</p></div>
+ <div class="rv"><b>2</b><h3>We size it</h3><p>Wrist, ankle, neck or ring. Fitted to you, not to a standard length.</p></div>
+ <div class="rv"><b>3</b><h3>Zap. Done.</h3><p>A tiny painless weld closes it for good. In and out in about 20 minutes.</p></div>
+</div>
+<style>
+.reel{padding:90px 0 70px;overflow:hidden}
+.lane{display:flex;gap:22px;width:max-content;padding:18px 0;animation:lane 60s linear infinite}.lane.b{animation-direction:reverse;animation-duration:70s}
+@keyframes lane{to{transform:translateX(-50%)}}
+.lane a{flex:none;width:clamp(170px,26vw,300px);aspect-ratio:4/5;border:2px solid var(--red);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 22px 40px -26px rgba(60,40,20,.55);transition:transform .5s}
+.lane a:nth-child(odd){transform:rotate(-3deg) translateY(10px)}.lane a:nth-child(even){transform:rotate(2.5deg)}
+.lane img{width:100%;height:100%;object-fit:cover}
+</style>
+<section class="reel"><div class="w"><h2 class="rv">The collection<span class="dot">.</span></h2><p class="rv">Permanent chains, engraved pieces and memorial jewellery, all made in Northampton.</p></div><div class="lane" id="laneA"></div><div class="lane b" id="laneB"></div></section>
+<div class="w"><h2 class="rv">Customer reviews<span class="dot">.</span></h2><div id="revHome"></div></div>
+<div class="w" style="padding:70px clamp(16px,4vw,40px)"><h2 class="rv">On the 'gram<span class="dot">.</span></h2><p class="rv">@evermore_permanentjewellery</p><div id="ig"></div></div>
+</section>
+
+<!-- GENERIC PAGE STYLES -->
+<style>
+.ph{padding:80px 0 40px;position:relative}.ph p{font-size:18px}
+.ph h1{font-size:clamp(40px,7vw,84px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.two img{border-radius:24px;width:100%;max-height:620px;object-fit:cover}
+.band{background:var(--soft);padding:80px 0;margin:40px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px;transition:transform .4s,box-shadow .4s}.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.sw{height:130px;border-radius:14px;margin-bottom:14px;display:grid;place-items:center;overflow:hidden}
+.price{font:700 20px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;color:var(--red)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 26px}.filters button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;cursor:pointer}.filters button.on{background:var(--red);border-color:var(--red);color:var(--iv)}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line)}th{font:600 13px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;color:var(--mut)}
+.note{font-size:13px;color:var(--mut)}
+.gal{columns:3 240px;column-gap:16px}.gal img{border-radius:16px;margin-bottom:16px;width:100%}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{font:600 18px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::after{content:"+";color:var(--red);font-size:26px;line-height:.8;transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}details p{margin-top:12px}
+.cta{background:var(--red);color:#fff;border-radius:28px;padding:clamp(30px,6vw,70px);margin:60px 0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}.cta h2{margin:0}.cta .btn{background:var(--iv);color:var(--red)}
+</style>
+
+<!-- PERMANENT -->
+<section class="page" id="p-permanent" hidden>
+<div class="w ph"><h1 class="rv">Permanent jewellery<span class="dot">.</span></h1><p class="rv">A clasp-free chain, measured to you and closed with a tiny weld. Shower in it, sleep in it, forget it's there. It'll still be there.</p><a class="btn r rv" href="#book">Book your welding</a></div>
+<div class="w two"><img class="rv" src="img/chain-bezel.jpg" alt="Silver and gold bezel chains"><div class="rv"><h2>How it works</h2><p>Choose a chain from the catalogue below and where you want it: bracelet, anklet, necklace or ring. We cut it to size, add any charms, and weld the ends together with a quick, painless spark. Your skin is protected throughout.</p><p>Want it off one day? Snip it with scissors. Bring it back and we'll reweld it for you.</p></div></div>
+<div class="band"><div class="w"><h2 class="rv">The chain catalogue<span class="dot">.</span></h2><div class="filters" id="chainF"></div><div class="grid" id="chains"></div><p class="note" style="margin-top:16px">Sample chain names and prices, to be replaced with Evermore's real catalogue.</p></div></div>
+<div class="w"><h2 class="rv">Pricing<span class="dot">.</span></h2><div class="scroll"><table class="rv"><thead><tr><th>Piece</th><th>Silver</th><th>Gold-filled</th><th>Solid 9ct</th></tr></thead><tbody id="ptable"></tbody></table></div><p class="note">Sample prices. Charms and birthstones are priced on top.</p>
+<h2 class="rv" style="margin-top:60px">Gallery<span class="dot">.</span></h2><div class="gal" id="galP"></div></div>
+<div class="w"><div class="cta"><h2>Ready to get zapped?</h2><a class="btn" href="#book">Book now</a></div></div>
+</section>
+
+<!-- ENGRAVING -->
+<style>
+.pz{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}@media(max-width:820px){.pz{grid-template-columns:1fr}}
+.tagp{aspect-ratio:1;max-width:380px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbe7a8,#d4a64a 45%,#9c7428);display:grid;place-items:center;text-align:center;box-shadow:inset 0 -14px 30px rgba(0,0,0,.25),0 30px 60px -30px rgba(0,0,0,.5);position:relative;overflow:hidden}
+.tagp.silver{background:radial-gradient(circle at 35% 30%,#fff,#c9ccd1 45%,#8a8f96)}
+.tagp span{color:rgba(60,40,10,.85);font-size:clamp(28px,6vw,46px);padding:20px;line-height:1.1;word-break:break-word;text-shadow:0 1px 0 rgba(255,255,255,.4)}.tagp.silver span{color:#3a3d42}
+.tagp img{position:absolute;width:42%;top:14%;mix-blend-mode:multiply;filter:grayscale(1) contrast(2);opacity:.7;border-radius:8px}
+.fonts{display:flex;flex-wrap:wrap;gap:8px}.fonts button{min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:18px}.fonts button.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.metal{display:flex;gap:10px}.metal button{flex:1}
+</style>
+<section class="page" id="p-engraving" hidden>
+<div class="w ph"><h1 class="rv">Engraving &amp; personalisation<span class="dot">.</span></h1><p class="rv">Names, dates, coordinates, a doodle from your kid or a loved one's handwriting. Engraved in the studio or ordered online.</p></div>
+<div class="w"><div class="pz"><div><div class="tagp" id="tag"><img id="tagImg" alt="" hidden><span id="tagTxt">Evermore</span></div><p class="note" style="text-align:center;margin:16px auto">Live preview</p></div>
+<div class="card"><h3>Try the personaliser</h3>
+<label for="eTxt">Your text</label><input id="eTxt" maxlength="24" value="Evermore">
+<label>Font</label><div class="fonts" id="fonts"></div>
+<label>Metal</label><div class="metal"><button class="btn o" data-m="gold">Gold</button><button class="btn o" data-m="silver">Silver</button></div>
+<label for="eImg">Upload a drawing or handwriting (optional)</label><input id="eImg" type="file" accept="image/*">
+<p class="note" style="margin-top:12px">This is the same personalisation box that appears on each shop product.</p>
+<a class="btn r" href="#shop" style="margin-top:8px">Shop engravable pieces</a></div></div>
+<h2 class="rv" style="margin-top:80px">Examples of our work<span class="dot">.</span></h2><div class="gal" id="galE"></div>
+<div class="band" style="border-radius:28px"><div class="w"><h2>Bespoke enquiry<span class="dot">.</span></h2><p>Something we don't list? Tell us the idea and we'll come back with a quote.</p><form class="fm" data-ok="Thanks! We'll be in touch within two working days."><div class="two" style="padding:0;gap:20px;align-items:start"><div><label for="b1">Name</label><input id="b1" required><label for="b2">Email</label><input id="b2" type="email" required></div><div><label for="b3">Your idea</label><textarea id="b3" rows="4" required></textarea><label for="b4">Reference image</label><input id="b4" type="file" accept="image/*"></div></div><button class="btn r" style="margin-top:18px">Send enquiry</button><p class="ok" role="status"></p></form></div></div></div>
+</section>
+
+<!-- MEMORIAL -->
+<section class="page" id="p-memorial" hidden>
+<div class="w ph"><h1 class="rv">Memorial &amp; ashes jewellery<span class="dot">.</span></h1><p class="rv">A gentle way to keep someone close. Handled with care, at your pace, with no pressure.</p></div>
+<div class="w two"><img class="rv" src="img/m-halo-heart.jpg" alt="Sterling silver CZ halo heart memorial pendant in a gift box"><div class="rv"><h2>Your options</h2><div id="memOpts"></div><a class="btn r" href="#contact">Talk to us first</a></div></div>
+<div class="band"><div class="w"><h2 class="rv">The memorial collection<span class="dot">.</span></h2><p class="rv">All pieces are 925 sterling silver.</p><div class="grid" id="memGrid"></div></div></div>
+<div class="w two" style="align-items:start"><div class="rv"><h2>Pendant prices</h2><p>Pendant only. Add an 18" sterling silver chain for £30.</p><div class="scroll"><table><thead><tr><th>Design</th><th style="text-align:right">Price</th></tr></thead><tbody id="memT"></tbody></table></div></div>
+<div class="rv"><h2>Choose your chain</h2><div id="chainInfo"></div></div></div>
+<div class="w"><h2 class="rv">More designs &amp; rings<span class="dot">.</span></h2><p class="rv">Ask us about prices, and sizing for rings.</p><div class="gal" id="rings"></div><a class="btn" href="#contact">Enquire about a design</a></div>
+<div class="w"><h2 class="rv" style="margin-top:70px">How we look after ashes<span class="dot">.</span></h2><div class="how" style="padding-top:20px" id="memSteps"></div><p class="note">Process wording to be confirmed by Evermore.</p></div>
+</section>
+
+<!-- SHOP -->
+<style>
+#beads{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0;padding:22px;background:var(--soft);align-items:center;min-height:90px}#beads b{width:44px;height:50px;border-radius:14px;display:grid;place-items:center;font:700 26px 'League Spartan',sans-serif;box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),inset 0 4px 8px rgba(255,255,255,.35);animation:bd .5s both cubic-bezier(.2,1.6,.4,1)}#beads b.ac{width:34px;height:34px;border-radius:50%}@keyframes bd{from{transform:translateY(-30px) scale(.4);opacity:0}}
+.prod{cursor:pointer;padding:0;overflow:hidden}.prod .sw{height:220px;border-radius:0;margin:0}.prod div.t{padding:18px}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:40px}@media(max-width:820px){.pd{grid-template-columns:1fr}}
+.revs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.stars{color:var(--red);letter-spacing:2px}
+</style>
+<section class="page" id="p-shop" hidden>
+<div class="w ph"><h1 class="rv">Shop<span class="dot">.</span></h1><p class="rv">Engraved, personalised and memorial pieces made in Northampton. Delivered UK-wide or collect from the studio.</p></div>
+<div class="w"><div class="filters" id="shopF"></div><div class="grid" id="prods"></div><p class="note" style="margin-top:14px">Memorial and STRUNG items show real photos; other products and prices are samples.</p></div>
+</section>
+<section class="page" id="p-product" hidden><div class="w" style="padding:60px clamp(16px,4vw,40px)" id="pdv"></div></section>
+
+<!-- BOOK -->
+<section class="page" id="p-book" hidden>
+<div class="w ph"><h1 class="rv">Book an appointment<span class="dot">.</span></h1><p class="rv">Pick a time that suits you. Bookings run through our Calendly, so you'll get a confirmation and reminder by email.</p></div>
+<div class="w"><div class="grid" id="bookTypes"></div>
+<div class="card" style="margin-top:30px;min-height:300px;display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,var(--card),var(--card) 14px,var(--soft) 14px,var(--soft) 28px)"><div><h3>Calendly booking calendar</h3><p>On the live site the existing Evermore Calendly embeds here.</p><a class="btn r" href="https://calendly.com/">Open Calendly</a></div></div></div>
+</section>
+
+<!-- FIND US -->
+<section class="page" id="p-find-us" hidden>
+<div class="w ph"><h1 class="rv">Where to find us<span class="dot">.</span></h1><p class="rv">At the studio in Northampton, or popping up at markets and events across Northamptonshire.</p></div>
+<div class="w two"><div class="card rv"><h3>The studio</h3><p>Address, opening hours and parking details go here.</p><p class="note">Studio details to be added.</p><a class="btn" href="#book">Book a studio visit</a></div>
+<div class="rv"><h3>Upcoming events</h3><div id="events"></div><p class="note">Sample events.</p></div></div>
+</section>
+
+<!-- PARTIES -->
+<section class="page" id="p-parties" hidden>
+<div class="w ph"><h1 class="rv">Private parties &amp; corporate events<span class="dot">.</span></h1><p class="rv">We bring the welder to you. Hen dos, birthdays, baby showers, staff days and brand activations.</p></div>
+<div class="w two"><img class="rv" src="img/stall.jpg" alt="Evermore chain bar set up at an outdoor event"><div class="rv"><h2>How parties work</h2><div id="partyInfo"></div>
+<form class="fm card" data-ok="Lovely! We'll check the date and reply with a quote."><h3>Enquire about a date</h3><label for="pa">Name</label><input id="pa" required><label for="pb">Email</label><input id="pb" type="email" required><label for="pc">Date</label><input id="pc" type="date" required><label for="pd">Guests</label><input id="pd" type="number" min="4" value="8"><label for="pe">Type</label><select id="pe"><option>Private party</option><option>Corporate event</option></select><button class="btn r" style="margin-top:16px">Send enquiry</button><p class="ok" role="status"></p></form></div></div>
+</section>
+
+<!-- VOUCHERS -->
+<style>
+.vc{aspect-ratio:1.6;max-width:480px;border-radius:24px;background:var(--red);color:var(--iv);padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;box-shadow:0 40px 70px -40px rgba(0,0,0,.7)}
+.vc::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:30px solid var(--sand);right:-120px;top:-120px;opacity:.9}
+.vc::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.18) 50%,transparent 60%);transform:translateX(-100%);animation:sh 3.5s infinite}@keyframes sh{60%,100%{transform:translateX(100%)}}
+.vc b{font:800 clamp(40px,8vw,64px) 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;line-height:1}
+.amts{display:flex;flex-wrap:wrap;gap:10px}.amts button{min-width:72px}
+</style>
+<section class="page" id="p-vouchers" hidden>
+<div class="w ph"><h1 class="rv">Gift vouchers<span class="dot">.</span></h1><p class="rv">The gift that lasts. Sent by email instantly or printed for you, and spendable in the studio or online.</p></div>
+<div class="w two" style="align-items:start"><div class="rv"><div class="vc"><div style="font:500 24px Montserrat;position:relative">EVERMORE<span style="color:var(--ink)">.</span></div><div><small id="vFor">For someone special</small><br><b id="vAmt">£50</b></div></div></div>
+<div class="card rv"><label>Amount</label><div class="amts" id="amts"></div><label for="vTo">To</label><input id="vTo" placeholder="Their name"><label for="vMsg">Message</label><textarea id="vMsg" rows="3" placeholder="Happy birthday!"></textarea><label for="vDel">Delivery</label><select id="vDel"><option>Email it to them now</option><option>Email it on a chosen date</option><option>Post a printed card</option></select><button class="btn r" id="vAdd" style="margin-top:18px">Add voucher to basket</button></div></div>
+</section>
+
+<!-- REPAIRS -->
+<section class="page" id="p-repairs" hidden>
+<div class="w ph"><h1 class="rv">Repairs &amp; aftercare<span class="dot">.</span></h1><p class="rv">Snapped, snipped for an MRI or just fancy a refresh? We've got you.</p></div>
+<div class="w two" style="align-items:start"><div class="rv" id="care"></div><div class="card rv"><h3>Repair prices</h3><table><tbody id="repT"></tbody></table><p class="note">Sample prices.</p><a class="btn" href="#book">Book a repair</a></div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about" hidden>
+<div class="w ph"><h1 class="rv">About us<span class="dot">.</span></h1><p class="rv">Evermore is an award-winning permanent jewellery studio in Northampton. Loud, warm and a bit cheeky, with jewellery that means something.</p></div>
+<div class="w two"><img class="rv" src="img/wrist.jpg" alt="Gold welded chains on a wrist"><div class="rv"><h2>Our story</h2><p>The founder's story, the team, the awards and the "no beige" attitude go here, written with the Evermore team.</p><p class="note">Story text to be supplied by Evermore.</p><a class="btn" href="#contact">Say hello</a></div></div>
+</section>
+
+<!-- FAQ -->
+<section class="page" id="p-faqs" hidden><div class="w ph"><h1 class="rv">FAQs<span class="dot">.</span></h1><div id="faq"></div></div></section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact" hidden>
+<div class="w ph"><h1 class="rv">Contact us<span class="dot">.</span></h1><p class="rv">Message us here, by email or on Instagram. We reply within two working days.</p></div>
+<div class="w two" style="align-items:start"><form class="fm card rv" data-ok="Message sent. Speak soon!"><label for="c1">Name</label><input id="c1" required><label for="c2">Email</label><input id="c2" type="email" required><label for="c3">Topic</label><select id="c3"><option>General</option><option>Permanent jewellery</option><option>Engraving</option><option>Memorial</option><option>Order help</option></select><label for="c4">Message</label><textarea id="c4" rows="5" required></textarea><button class="btn r" style="margin-top:16px">Send</button><p class="ok" role="status"></p></form>
+<div class="rv"><h3>Elsewhere</h3><p>Instagram: @evermore_permanentjewellery<br>Facebook: Evermore Permanent Jewellery<br>Studio: Northampton &amp; Northamptonshire</p></div></div>
+</section>
+
+<!-- POLICIES -->
+<section class="page" id="p-policies" hidden><div class="w ph"><h1 class="rv">Policies &amp; terms<span class="dot">.</span></h1><p>Each policy below becomes its own page, written to UK consumer law and checked by Evermore before launch.</p><div id="pol"></div></div></section>
+
+</main>
+
+<!-- CART DRAWER -->
+<style>
+#cart{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:70;transform:translateX(105%);transition:transform .6s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 60px rgba(0,0,0,.2)}#cart.open{transform:none}
+#cart .hd{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}#cart .bd{flex:1;overflow:auto;padding:20px}#cart .ft{padding:20px;border-top:1px solid var(--line)}
+.li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.li small{color:var(--mut);display:block}
+.seg{display:flex;gap:8px}.seg button{flex:1;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;cursor:pointer}.seg button.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.tot{display:flex;justify-content:space-between;font-size:15px;margin:4px 0}.tot.g{font:700 20px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;margin-top:10px}
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:65;opacity:0;pointer-events:none;transition:opacity .4s}#scrim.on{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,150%);background:var(--red);color:var(--iv);padding:14px 22px;border-radius:99px;font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;z-index:95;transition:transform .5s cubic-bezier(.2,1.4,.4,1)}#toast.on{transform:translate(-50%,0)}
+</style>
+<div id="scrim"></div>
+<aside id="cart" aria-label="Basket"><div class="hd"><h3 style="margin:0">Your basket</h3><button class="ic" id="cx" aria-label="Close basket"><svg width="22" height="22" stroke="currentColor" stroke-width="2.2"><path d="M5 5l12 12M17 5L5 17"/></svg></button></div>
+<div class="bd"><div id="lines"></div>
+<label>Delivery or collection</label><div class="seg" id="ship"><button data-s="del" class="on">Royal Mail tracked</button><button data-s="col">Collect from studio</button></div>
+<label for="code">Discount or voucher code</label><div style="display:flex;gap:8px"><input id="code" placeholder="Try NOBEIGE10"><button class="btn" id="apply">Apply</button></div><p class="note" id="codeMsg"></p></div>
+<div class="ft"><div id="tots"></div><button class="btn r" id="pay" style="width:100%;justify-content:center;margin-top:12px">Checkout securely</button><p class="note" style="text-align:center;margin:8px 0 0">Card, Apple Pay, Google Pay and PayPal on the live site.</p></div></aside>
+<div id="toast" role="status"></div>
+
+<!-- FOOTER -->
+<style>
+footer{background:var(--red);color:var(--iv);padding:80px 0 30px;margin-top:80px}footer a{text-decoration:none;opacity:.85}footer a:hover{opacity:1;color:var(--ink)}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}@media(max-width:820px){.fg{grid-template-columns:1fr 1fr}}
+.fg h4{font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;margin:0 0 12px;color:var(--ink)}.fg ul{list-style:none;padding:0;margin:0;line-height:2.1}
+footer input{background:var(--iv);border-color:var(--iv);color:var(--ink)}footer .btn.r{background:var(--iv);color:var(--red)}footer .huge .dot{color:var(--ink)}footer .note{color:var(--iv)!important;opacity:.8}
+.huge{font:800 clamp(60px,17vw,240px)/.85 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif;letter-spacing:-.05em;margin-top:60px;opacity:.95}
+</style>
+<footer><div class="w"><div class="fg">
+<div><h4>Newsletter</h4><p>New chains, events and the odd cheeky offer. No beige emails.</p><form class="fm" id="nl" data-ok="You're in! Check your inbox." style="display:flex;gap:8px;flex-wrap:wrap"><input type="email" required placeholder="you@email.com" aria-label="Email" style="flex:1 1 200px"><button class="btn r">Sign up</button><p class="ok" role="status" style="flex-basis:100%"></p></form></div>
+<div><h4>Services</h4><ul><li><a href="#permanent">Permanent</a></li><li><a href="#engraving">Engraving</a></li><li><a href="#memorial">Memorial</a></li><li><a href="#parties">Parties</a></li><li><a href="#repairs">Repairs</a></li></ul></div>
+<div><h4>Shop</h4><ul><li><a href="#shop">Shop all</a></li><li><a href="#product-strung">STRUNG</a></li><li><a href="#vouchers">Gift vouchers</a></li><li><a href="#book">Book</a></li><li><a href="#find-us">Find us</a></li></ul></div>
+<div><h4>Help</h4><ul><li><a href="#about">About</a></li><li><a href="#faqs">FAQs</a></li><li><a href="#contact">Contact</a></li><li><a href="#policies">Policies &amp; terms</a></li></ul></div>
+</div><div class="huge" style="font-family:Montserrat;font-weight:500;letter-spacing:.01em">EVERMORE<span class="dot">.</span></div><p class="note" style="margin-top:20px">Website preview by Orbital Estúdio</p></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const gbp=n=>'£'+(Math.round(n*100)/100).toFixed(2).replace('.00','');
+// ===== EDITABLE CONTENT (on the live site these come from the CMS) =====
+const PROMOS=['New: STRUNG personalised keyrings','Premium chains back in stock','Free UK delivery over £60','Gift vouchers sent instantly','Book your Christmas welding now','Engraving while you wait'];
+const NAV=[['home','Home'],['permanent','Permanent'],['engraving','Engraving'],['memorial','Memorial'],['shop','Shop'],['parties','Parties'],['vouchers','Vouchers'],['book','Book']];
+const MORE=[['find-us','Where to find us'],['repairs','Repairs & aftercare'],['about','About us'],['faqs','FAQs'],['contact','Contact'],['policies','Policies & terms']];
+const CAMPAIGN=[['iv','No beige.<br>No boring<i>.</i>','Just jewellery with personality','wrist'],['rd','These chains are stun, hun<i>.</i>','Premium chains back in stock','chain-clover'],['sd','Tinsel is temporary. This sparkle isn\'t<i>.</i>','Restocked just in time for Christmas','m-halo-heart'],['iv','Come as you are, leave with jewellery<i>.</i>','(We don\'t care if you didn\'t shave your legs)','rings'],['rd','I\'ve made worse decisions with more money<i>.</i>','Permanent jewellery. Money well spent','m-emerald'],['sd','Can\'t be arsed with fiddly clasps<i>?</i>','Get welded instead','chain-bezel']];
+const CHAINS=[
+ {n:'Clover',cat:'Sparkle',img:'chain-clover',m:'Silver · Gold-filled',p:55},
+ {n:'Bezel',cat:'Sparkle',img:'chain-bezel',m:'Silver · Gold-filled',p:50},
+ {n:'Paperclip',cat:'Classic',c:['#e9e5de','#c8c1b5'],m:'Silver · Gold-filled · 9ct',p:40},
+ {n:'Satellite',cat:'Classic',c:['#f3d98e','#c99a3b'],m:'Silver · Gold-filled',p:40},
+ {n:'Curb',cat:'Classic',c:['#f3d98e','#b88a2e'],m:'Silver · Gold-filled · 9ct',p:45},
+ {n:'Figaro',cat:'Statement',c:['#e9e5de','#9da2a8'],m:'Silver',p:50},
+ {n:'Rope',cat:'Statement',c:['#f3d98e','#a8791f'],m:'Gold-filled · 9ct',p:60},
+ {n:'Dainty cable',cat:'Classic',c:['#f7f3ec','#cfd3d8'],m:'Silver · Gold-filled · 9ct',p:35}];
+const PRICES=[['Bracelet',35,45,140],['Anklet',45,55,170],['Necklace',65,80,260],['Ring',30,35,95],['Charm add-on',10,15,40]];
+const PRODUCTS=[
+ {id:'strung',n:'STRUNG letter keyring',cat:'Strung',p:18,ph:'strung-red',strung:1,d:'Chunky glossy letter beads on cream rope with a gold swivel clip. Up to 10 letters.'},
+ {id:'strung-charm',n:'STRUNG bag charm',cat:'Strung',p:22,ph:'strung-black',strung:1,d:'A longer charm for bags and belt loops. Up to 10 letters.'},
+ {id:'name-bar',n:'Engraved name bar necklace',cat:'Engraved',p:45,c:['#f3d98e','#b88a2e'],pers:1,d:'A slim bar engraved with a name, date or coordinates.'},
+ {id:'disc',n:'Initial disc bracelet',cat:'Personalised',p:38,c:['#f7f3ec','#c8ccd2'],pers:1,d:'A round charm with an initial, like our "e".'},
+ {id:'lobster',n:'Satellite clasp bracelet',cat:'Clasp jewellery',p:32,c:['#f3d98e','#c99a3b'],d:'Not ready to be welded? The same chains with a clasp.'},
+ {id:'keyring',n:'Engraved keepsake keyring',cat:'Keepsakes',p:22,c:['#e9e5de','#9da2a8'],pers:1,d:'A pocket-sized reminder with a name, date or message.'},
+ {id:'coord',n:'Coordinates cuff',cat:'Engraved',p:55,c:['#f3d98e','#a8791f'],pers:1,d:'Where you met, married or grew up.'}];
+const MEMP=[
+ {id:'m-heart',n:'Plain heart memorial pendant',p:69,ph:'m-heart',chain:1},
+ {id:'m-round',n:'Plain round memorial pendant',p:69,ph:'m-round',chain:1},
+ {id:'m-paw',n:'Paw print memorial pendant',p:69,ph:'m-paw-pendant',chain:1},
+ {id:'m-bird',n:'Bird memorial pendant',p:69,ph:'m-bird',chain:1},
+ {id:'m-letters',n:'Initial letter memorial pendant',p:69,ph:'m-letters',chain:1,letter:1},
+ {id:'m-emerald',n:'Emerald cut crystal memorial pendant',p:89,ph:'m-emerald',chain:1},
+ {id:'m-open-heart',n:'CZ open heart memorial piece',p:99,ph:'r-cz-heart',chain:1},
+ {id:'m-halo-heart',n:'CZ halo heart memorial pendant',p:99,ph:'m-halo-heart',chain:1},
+ {id:'m-halo-round',n:'CZ halo round memorial pendant',p:99,ph:'m-halo-round',chain:1},
+ {id:'m-charm',n:'Sterling silver memorial charm',p:79,ph:'m-heart-charm',inc:'Charm only'},
+ {id:'m-bracelet',n:'Sterling silver memorial bracelet',p:95,ph:'m-heart-bracelet',inc:'Complete bracelet'},
+ {id:'m-studs',n:'Memorial bezel stud earrings',p:79,ph:'m-studs',inc:'Pair'},
+ {id:'m-cz-studs',n:'CZ heart memorial stud earrings',p:89,ph:'m-cz-studs',inc:'Pair'}
+].map(x=>({cat:'Memorial',mem:1,d:x.chain?'Sterling silver pendant. Pendant only, or add an 18\" sterling silver chain for £30.':'Sterling silver. Includes: '+x.inc+'.',...x}));
+PRODUCTS.push(...MEMP);
+const CHAINOPT=[['No chain (pendant only)',0],['18" diamond cut curb chain',30],['18" diamond cut Singapore rope chain',30]];
+const MORE_DESIGNS=[['x-paw-charm','Paw print dangle charm'],['m-bird-charm','Bird charm'],['x-round-bracelet','Round bezel bracelet'],['x-padlock-bracelet','Heart padlock bracelet'],['m-paw','Paw print bracelet'],['x-rect-pendant','Rectangle bezel pendant'],['x-teardrop-studs','Teardrop halo studs'],['x-star-studs','Star studs']];
+const RINGS=[['r-heart','Heart memorial ring'],['r-round','Round memorial ring'],['r-marquise','Marquise memorial ring'],['r-cz-heart','CZ heart ring'],['r-emerald','Emerald cut ring']];
+const FONTS=[['Script','Great Vibes'],['Classic','Cormorant Garamond'],['Bold','Inter Tight'],['Serif','Playfair Display'],['Type','Space Mono']];
+const EVENTS=[['2026-12-19','Christmas market','Northampton town centre'],['2027-01-24','Wedding fair','Northamptonshire'],['2027-02-13','Galentine\'s pop-up','The studio'],['2027-03-07','Mother\'s Day market','Market Harborough']];
+const MEM=[['Pendants','Nine designs from £69, worn alone or on an 18" sterling silver chain.'],['Charms & bracelets','A memorial charm (£79) or a complete bracelet (£95).'],['Earrings','Bezel studs (£79) or CZ heart studs (£89), sold as a pair.'],['Handwriting & fingerprints','Engraved from a card, letter or print you send us.'],['Matching family chains','The same chain welded on everyone who wants one, in one visit.'],['Pet memorials','Paw and nose prints, names and dates.']];
+const MSTEPS=[['Request a kit','We post you a free, discreet kit with a small sealed pot.'],['Send it back','Tracked and insured, addressed to us by name.'],['We make it','Ashes are handled by one person, by hand.'],['Back to you','Any unused ashes are returned with your piece.']];
+const PARTY=['Minimum of 6 guests','We bring the full welding kit and a chain bar','Each guest pays for their own piece, or the host covers it','Travel across Northamptonshire included'];
+const CARE=[['Day to day','Wash with mild soap and water. Pat dry. Swim and shower as normal.'],['Medical or MRI','We can remove it safely. Bring it back for a free reweld within 12 months.'],['Snapped?','Keep the chain and book a repair. Most can be rewelded in minutes.'],['Tarnish','Silver dulls over time. A polishing cloth sorts it out.']];
+const REP=[['Reweld (own chain)','£10'],['Reweld after MRI or surgery','Free'],['Chain extension','£10'],['Replace a charm','£8']];
+const FAQ=[['Does it hurt?','No. The weld is a tiny spark that only touches the chain, and your skin is shielded.'],['Can I take it off?','Yes, snip it with scissors at the join. Bring it back and we can reweld it.'],['Can I shower or swim in it?','Yes. Our chains are made for everyday wear.'],['How long does an appointment take?','About 20 minutes per piece.'],['Do you do walk-ins?','When there is space, yes. Booking guarantees your slot.'],['How long does an online order take?','Personalised pieces are made to order, usually within 5 to 7 working days.'],['Can I return a personalised item?','Personalised items cannot be returned unless faulty, in line with UK consumer law. Full details are in our returns policy.'],['Do you do tooth gems?','Yes, in the studio. Book through the appointment page.']];
+const POLICIES=['Terms & conditions of sale','Delivery & collection','Returns & refunds (incl. personalised items)','Privacy policy (UK GDPR)','Cookie policy','Gift voucher terms','Booking & cancellation policy','Aftercare & warranty','Memorial & ashes handling policy','Accessibility statement'];
+const REVIEWS=[]; // live site: Judge.me / Google reviews widget
+const CODES={NOBEIGE10:{t:'pct',v:10,l:'10% off (demo code)'},GIFT25:{t:'fix',v:25,l:'£25 gift voucher (demo)'}};
+// ===== RENDER =====
+$('#promo').textContent=(PROMOS.join('   ●   ')+'   ●   ').repeat(4);
+$('#nav').innerHTML=NAV.map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+$('#mlinks').innerHTML=[...NAV,...MORE].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+$('#campaign').innerHTML=[...CAMPAIGN,...CAMPAIGN].map(([c,h,l,ph])=>`<div class="cp ${c} rv"><h3>${h}</h3><div class="lb">${l}</div><figure><img src="img/${ph}.jpg" alt="" loading="lazy"></figure><div class="ft">EVERMORE<span class="dot">.</span><small>PERMANENT JEWELLERY</small></div></div>`).join('');
+const sw=o=>(o.ph||o.img)?`<div class="sw" style="background:#000"><img src="img/${o.ph||o.img}.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>`:`<div class="sw" style="background:linear-gradient(135deg,${o.c[0]},${o.c[1]})">${chainSvg()}</div>`;
+function chainSvg(){let s='';for(let i=0;i<7;i++)s+=`<ellipse cx="${20+i*26}" cy="40" rx="16" ry="${i%2?4:10}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="3"/>`;return `<svg viewBox="0 0 200 80" width="80%">${s}</svg>`}
+let cf='All';
+function drawChains(){const cats=['All',...new Set(CHAINS.map(c=>c.cat))];$('#chainF').innerHTML=cats.map(c=>`<button class="${c==cf?'on':''}">${c}</button>`).join('');
+ $('#chains').innerHTML=CHAINS.filter(c=>cf=='All'||c.cat==cf).map(c=>`<div class="card">${sw(c)}<h3>${c.n}</h3><p class="note" style="margin:0 0 8px">${c.m}</p><span class="price">from ${gbp(c.p)}</span></div>`).join('')}
+$('#chainF').onclick=e=>{if(e.target.tagName=='BUTTON'){cf=e.target.textContent;drawChains()}};drawChains();
+$('#ptable').innerHTML=PRICES.map(r=>`<tr><td><b>${r[0]}</b></td>${r.slice(1).map(v=>`<td>from ${gbp(v)}</td>`).join('')}</tr>`).join('');
+const gal=['wrist','rings','chain-bezel','tattoo','stall','chain-clover'];
+$('#galP').innerHTML=gal.map(g=>`<img class="rv" src="img/${g}.jpg" alt="" loading="lazy">`).join('');
+$('#galE').innerHTML=['m-letters','chain-clover','m-halo-round'].map(g=>`<img class="rv" src="img/${g}.jpg" alt="" loading="lazy">`).join('')+'<p class="note">Engraving photos from Evermore\'s Instagram will go here.</p>';
+const card=p=>`<a class="card prod" href="#product-${p.id}" style="text-decoration:none">${sw(p)}<div class="t"><p class="note" style="margin:0">${p.cat}</p><h3 style="font-size:18px">${p.n}</h3><span class="price">${p.chain?'from ':''}${gbp(p.p)}</span></div></a>`;
+$('#memGrid').innerHTML=MEMP.map(card).join('');
+$('#memT').innerHTML=MEMP.filter(p=>p.chain).map(p=>`<tr><td>${p.n.replace(' memorial pendant','').replace(' memorial piece','')}</td><td style="text-align:right"><b>${gbp(p.p)}</b></td></tr>`).join('');
+$('#chainInfo').innerHTML=[['c-curb','Diamond cut curb, 1.5mm'],['c-rope','Diamond cut Singapore rope, 1.5mm']].map(c=>`<figure style="margin:0 0 18px"><img src="img/${c[0]}.jpg" alt="${c[1]} chain, 925 sterling silver, 18 inch" loading="lazy" style="border:1px solid var(--line)"><figcaption class="note">${c[1]} · +£30</figcaption></figure>`).join('');
+const REEL_A=[['wrist','permanent'],['m-halo-heart','memorial'],['chain-clover','permanent'],['m-letters','engraving'],['rings','permanent'],['m-paw-pendant','memorial'],['strung-red','product-strung'],['m-emerald','memorial'],['tattoo','permanent']];
+const REEL_B=[['m-heart-bracelet','memorial'],['chain-bezel','permanent'],['m-cz-studs','memorial'],['stall','find-us'],['m-bird','memorial'],['x-padlock-bracelet','memorial'],['strung-black','product-strung'],['m-halo-round','memorial'],['x-star-studs','memorial']];
+const lane=(id,arr)=>{const h=arr.map(([i,l])=>`<a href="#${l}"><img src="img/${i}.jpg" alt="" loading="lazy"></a>`).join('');$(id).innerHTML=h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ')};
+lane('#laneA',REEL_A);lane('#laneB',REEL_B);
+$('#rings').innerHTML=[...MORE_DESIGNS,...RINGS].map(r=>`<img class="rv" src="img/${r[0]}.jpg" alt="${r[1]}" loading="lazy">`).join('');
+$('#memOpts').innerHTML=MEM.map(m=>`<details><summary>${m[0]}</summary><p>${m[1]}</p></details>`).join('');
+$('#memSteps').innerHTML=MSTEPS.map((m,i)=>`<div class="rv"><b>${i+1}</b><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+$('#partyInfo').innerHTML='<ul style="padding-left:20px;line-height:2">'+PARTY.map(p=>`<li>${p}</li>`).join('')+'</ul>';
+$('#care').innerHTML=CARE.map(c=>`<h3>${c[0]}</h3><p>${c[1]}</p>`).join('');
+$('#repT').innerHTML=REP.map(r=>`<tr><td>${r[0]}</td><td style="text-align:right"><b>${r[1]}</b></td></tr>`).join('');
+$('#faq').innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('#pol').innerHTML=POLICIES.map(p=>`<details><summary>${p}</summary><p class="note">Policy text to be written and approved before launch.</p></details>`).join('');
+const fmt=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+$('#events').innerHTML=EVENTS.map(e=>`<div class="li"><div><b>${e[1]}</b><small>${e[2]}</small></div><div style="text-align:right">${fmt(e[0])}</div></div>`).join('');
+$('#bookTypes').innerHTML=[['Permanent jewellery','20 min per piece'],['Engraving','15 min'],['Tooth gems','30 min'],['Repair or reweld','10 min']].map(b=>`<a class="card" href="https://calendly.com/" style="text-decoration:none"><h3>${b[0]}</h3><p class="note">${b[1]}</p><span class="price">Choose a time →</span></a>`).join('');
+const revBlock=()=>REVIEWS.length?'':`<div class="card" style="text-align:center;padding:40px"><p class="stars" style="font-size:22px;margin:0 auto 10px">★★★★★</p><p style="margin:0 auto">Real customer reviews load here from the reviews app and Google, with photos.</p></div>`;
+$('#revHome').innerHTML=revBlock();
+$('#ig').innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:20px">${['wrist','rings','strung-red','stall','chain-clover','tattoo','strung-black','chain-bezel'].map(i=>`<img src="img/${i}.jpg" alt="" loading="lazy" style="aspect-ratio:1;object-fit:cover;border-radius:8px">`).join('')}</div><p class="note">Live Instagram feed on the real site.</p>`;
+// shop
+let sf='All';
+function drawShop(){const cats=['All',...new Set(PRODUCTS.map(p=>p.cat))];$('#shopF').innerHTML=cats.map(c=>`<button class="${c==sf?'on':''}">${c}</button>`).join('');
+ $('#prods').innerHTML=PRODUCTS.filter(p=>sf=='All'||p.cat==sf).map(card).join('')}
+$('#shopF').onclick=e=>{if(e.target.tagName=='BUTTON'){sf=e.target.textContent;drawShop()}};drawShop();
+function drawProduct(id){const p=PRODUCTS.find(x=>x.id==id);if(!p)return false;
+ $('#pdv').innerHTML=`<a href="#shop" class="note">← Back to shop</a><div class="pd" style="margin-top:20px"><div>${p.ph?`<img src="img/${p.ph}.jpg" alt="${p.n}" style="width:100%;max-height:640px;object-fit:cover">`:sw(p).replace('class="sw"','class="sw" style="height:min(70vh,520px);border-radius:0;background:linear-gradient(135deg,'+p.c[0]+','+p.c[1]+')"')}</div>
+ <div><p class="note">${p.cat}</p><h1 style="font-size:clamp(32px,5vw,52px)">${p.n}</h1><p class="price" style="font-size:28px">${gbp(p.p)}</p><p>${p.d}</p>
+ ${p.strung?`<label for="sl">Your letters</label><input id="sl" maxlength="10" value="STRUNG"><label>Bead colour</label><div class="seg" id="sc"><button type="button" class="on" data-c="#d81f1f">Red</button><button type="button" data-c="#151515">Black</button><button type="button" data-c="#e9dfc8">Cream</button></div><label>Accent bead</label><div class="seg" id="sa"><button type="button" class="on" data-c="#151515">Black</button><button type="button" data-c="#d81f1f">Red</button><button type="button" data-c="#c99a3b">Gold</button></div><div id="beads" aria-live="polite"></div>`:p.mem?(p.chain?`<label for="pch">Chain</label><select id="pch">${CHAINOPT.map(c=>`<option>${c[0]}${c[1]?` (+£${c[1]})`:``}</option>`).join(``)}</select>`:``)+(p.letter?`<label for="plt">Initial</label><input id="plt" maxlength="1" placeholder="A">`:``)+`<label for="pnote">Anything we should know? (optional)</label><textarea id="pnote" rows="3"></textarea>`:`<label for="pm">Metal</label><select id="pm"><option>Sterling silver</option><option>Gold-filled (+£10)</option></select>`}
+ ${p.pers?`<label for="pt">Engraving text</label><input id="pt" maxlength="20" placeholder="Up to 20 characters"><label>Font</label><div class="fonts" id="pf">${FONTS.map((f,i)=>`<button type="button" class="${i?'':'on'}" data-f="${f[1]}" style="font-family:'${f[1]}'">${f[0]}</button>`).join('')}</div><p id="pprev" style="font-family:'Great Vibes';font-size:34px;margin:14px 0;min-height:44px"></p>`:''}
+ ${p.up?`<label for="pu">Upload your image</label><input id="pu" type="file" accept="image/*"><img id="pui" alt="" hidden style="max-height:120px;margin-top:10px;border-radius:10px">`:''}
+ <button class="btn r" id="padd" style="margin-top:20px;width:100%;justify-content:center">Add to basket</button>
+ <p class="note" style="margin-top:10px">${p.mem?'925 sterling silver. ':''}Free studio collection.</p></div></div>
+ <h2 style="margin-top:70px">Reviews<span class="dot">.</span></h2>${revBlock()}`;
+ let font='Great Vibes';const pv=$('#pprev'),pt=$('#pt');
+ if(pt){const u=()=>{pv.textContent=pt.value||'Your text';pv.style.fontFamily=`'${font}'`};pt.oninput=u;$('#pf').onclick=e=>{const b=e.target.closest('button');if(!b)return;font=b.dataset.f;$$('#pf button').forEach(x=>x.classList.toggle('on',x==b));u()};u()}
+ const pu=$('#pu');if(pu)pu.onchange=()=>{const f=pu.files[0];if(f){const i=$('#pui');i.src=URL.createObjectURL(f);i.hidden=false}};
+ if(p.strung){let bc='#d81f1f',ac='#151515';const sl=$('#sl'),bd=$('#beads');const dr=()=>{const t=(sl.value||'').toUpperCase().replace(/[^A-Z0-9&♥ ]/g,'');bd.innerHTML=[...t].map((ch,i)=>ch==' '?'<span style="width:14px"></span>':`<b style="background:${bc};color:${bc=='#e9dfc8'?'#242424':'#fff'};animation-delay:${i*60}ms">${ch}</b>`).join('')+`<b class="ac" style="background:${ac}"></b>`};
+  const pick=(id,f)=>$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;f(b.dataset.c);$$(id+' button').forEach(x=>x.classList.toggle('on',x==b));dr()};pick('#sc',c=>bc=c);pick('#sa',c=>ac=c);sl.oninput=dr;dr();
+  $('#padd').onclick=()=>addCart({n:p.n,p:p.p,o:`"${sl.value.toUpperCase()}" · ${$('#sc .on').textContent} beads · ${$('#sa .on').textContent} accent`});return true}
+ if(p.mem){$('#padd').onclick=()=>{const ch=p.chain?CHAINOPT[$('#pch').selectedIndex]:null,lt=$('#plt');addCart({n:p.n,p:p.p+(ch?ch[1]:0),o:[ch&&ch[1]?ch[0]:(p.chain?'Pendant only':''),lt&&lt.value?'Initial '+lt.value.toUpperCase():''].filter(Boolean).join(' · ')})};return true}
+ $('#padd').onclick=()=>{const gold=$('#pm').selectedIndex==1;addCart({n:p.n,p:p.p+(gold?10:0),o:[gold?'Gold-filled':'Silver',pt&&pt.value?`"${pt.value}" in ${font}`:'',pu&&pu.files[0]?'Image uploaded':''].filter(Boolean).join(' · ')})};return true}
+// personaliser
+let ef='Great Vibes';$('#fonts').innerHTML=FONTS.map((f,i)=>`<button class="${i?'':'on'}" data-f="${f[1]}" style="font-family:'${f[1]}'">${f[0]}</button>`).join('');
+const upd=()=>{$('#tagTxt').textContent=$('#eTxt').value||' ';$('#tagTxt').style.fontFamily=`'${ef}'`};upd();
+$('#eTxt').oninput=upd;$('#fonts').onclick=e=>{const b=e.target.closest('button');if(!b)return;ef=b.dataset.f;$$('#fonts button').forEach(x=>x.classList.toggle('on',x==b));upd()};
+$$('[data-m]').forEach(b=>b.onclick=()=>$('#tag').classList.toggle('silver',b.dataset.m=='silver'));
+$('#eImg').onchange=e=>{const f=e.target.files[0];if(f){const i=$('#tagImg');i.src=URL.createObjectURL(f);i.hidden=false;$('#tagTxt').style.marginTop='45%'}};
+// voucher
+let va=50;$('#amts').innerHTML=[25,50,75,100,150].map(a=>`<button class="btn ${a==50?'':'o'}" data-a="${a}">£${a}</button>`).join('');
+$('#amts').onclick=e=>{const b=e.target.closest('button');if(!b)return;va=+b.dataset.a;$('#vAmt').textContent='£'+va;$$('#amts button').forEach(x=>x.classList.toggle('o',x!=b))};
+$('#vTo').oninput=e=>$('#vFor').textContent=e.target.value?'For '+e.target.value:'For someone special';
+$('#vAdd').onclick=()=>addCart({n:'Gift voucher',p:va,o:($('#vTo').value?'To '+$('#vTo').value+' · ':'')+$('#vDel').value,v:1});
+// cart
+let cart=[],ship='del',disc=null;
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2400)}
+function addCart(i){cart.push(i);drawCart();toast('Added to basket');}
+function drawCart(){$('#cc').textContent=cart.length;
+ $('#lines').innerHTML=cart.length?cart.map((c,i)=>`<div class="li"><div><b>${c.n}</b><small>${c.o||''}</small><button data-r="${i}" style="background:none;border:0;color:var(--red);padding:4px 0;cursor:pointer;font:600 13px Inter">Remove</button></div><b>${gbp(c.p)}</b></div>`).join(''):'<p>Your basket is empty. <a href="#shop">Go shopping</a></p>';
+ const sub=cart.reduce((s,c)=>s+c.p,0),onlyV=cart.length&&cart.every(c=>c.v),del=ship=='del'&&!onlyV&&sub>0&&sub<60?3.95:0;
+ let d=0;if(disc)d=disc.t=='pct'?sub*disc.v/100:Math.min(disc.v,sub);
+ $('#tots').innerHTML=`<div class="tot"><span>Subtotal</span><span>${gbp(sub)}</span></div>${d?`<div class="tot"><span>${disc.l}</span><span>−${gbp(d)}</span></div>`:''}<div class="tot"><span>${ship=='col'?'Studio collection':'Delivery'}</span><span>${del?gbp(del):'Free'}</span></div><div class="tot g"><span>Total</span><span>${gbp(sub-d+del)}</span></div>`}
+$('#lines').onclick=e=>{const r=e.target.dataset.r;if(r!=null){cart.splice(+r,1);drawCart()}};
+$('#ship').onclick=e=>{const b=e.target.closest('button');if(!b)return;ship=b.dataset.s;$$('#ship button').forEach(x=>x.classList.toggle('on',x==b));drawCart()};
+$('#apply').onclick=()=>{const k=$('#code').value.trim().toUpperCase();disc=CODES[k]||null;$('#codeMsg').textContent=disc?'Applied: '+disc.l:'That code isn\'t valid. Demo codes: NOBEIGE10, GIFT25';drawCart()};
+$('#pay').onclick=()=>toast(cart.length?'Preview: payment opens on the live shop':'Your basket is empty');
+const openCart=o=>{$('#cart').classList.toggle('open',o);$('#scrim').classList.toggle('on',o)};
+$('#cartBtn').onclick=()=>openCart(true);$('#cx').onclick=$('#scrim').onclick=()=>openCart(false);drawCart();
+// menu
+const menu=o=>{$('#menu').classList.toggle('open',o);$('#menu').setAttribute('aria-hidden',!o)};
+$('#burger').onclick=()=>menu(true);$('#mx').onclick=()=>menu(false);
+// forms
+$$('.fm').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.ok').textContent=f.dataset.ok;f.reset()}));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+const watch=()=>$$('.page:not([hidden]) .rv:not(.in)').forEach(el=>io.observe(el));
+// parallax
+const hp=$('#hpic img');addEventListener('scroll',()=>{if(hp)hp.style.transform=`scale(1.08) translateY(${scrollY*.12}px)`},{passive:true});
+// router
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;let first=true;
+function route(){let h=location.hash.slice(1)||'home',pid=null;if(h.startsWith('product-')){pid=h.slice(8);h='product'}
+ if(!$('#p-'+h))h='home';
+ const show=()=>{$$('.page').forEach(p=>p.hidden=p.id!='p-'+h);if(pid&&!drawProduct(pid)){location.hash='shop';return}
+  $$('nav.main a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+(h=='product'?'shop':h)));menu(false);openCart(false);scrollTo(0,0);watch();
+  document.title=(h=='home'?'':(([...NAV,...MORE].find(n=>n[0]==h)||[,'Shop'])[1]+' · '))+'Evermore Permanent Jewellery'};
+ if(first||reduce){show();first=false;return}
+ const c=$('#curtain');c.classList.remove('go');void c.offsetWidth;c.classList.add('go');setTimeout(show,450)}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
