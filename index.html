@@ -74,7 +74,7 @@ nav.main{display:flex;gap:22px;margin-left:auto;font:600 14px 'Neue Haas Grotesk
 .svc a figure{margin:0;height:260px;overflow:hidden}.svc a img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.svc a:hover img{transform:scale(1.08)}
 .svc a h3{font-size:24px;margin:6px 0 0;transition:color .3s}.svc a span{color:var(--red)}.svc a span{font:600 14px 'Neue Haas Grotesk Display Pro','Inter Tight',Helvetica,sans-serif}
 .att{background:var(--sand);color:var(--ink);padding:100px 0;overflow:hidden}
-.att .row{display:flex;gap:22px;width:max-content;padding:30px 0;animation:lane 55s linear infinite}
+.att .row{display:flex;gap:22px;padding:30px 16px;overflow-x:auto;scrollbar-width:none;touch-action:pan-x pan-y;cursor:grab}.att .row::-webkit-scrollbar,.lane::-webkit-scrollbar{display:none}
 .cp{flex:none;width:min(320px,78vw);padding:28px;display:flex;flex-direction:column;position:relative;overflow:hidden;scroll-snap-align:center;transition:transform .5s;background:var(--iv);color:var(--ink);box-shadow:0 30px 50px -35px rgba(60,40,20,.45)}
 .cp h3{font:800 clamp(28px,3.6vw,38px)/.98 'Inter Tight',sans-serif;letter-spacing:-.035em;margin:0}.cp h3 i{font-style:normal;color:var(--red)}
 .cp .lb{align-self:flex-start;background:var(--red);color:var(--iv);font:800 14px/1.15 'Inter Tight',sans-serif;text-transform:uppercase;padding:10px 14px;margin-top:16px;transform:rotate(-2deg);max-width:85%}
@@ -127,7 +127,7 @@ nav.main{display:flex;gap:22px;margin-left:auto;font:600 14px 'Neue Haas Grotesk
 </div>
 <style>
 .reel{padding:90px 0 70px;overflow:hidden}
-.lane{display:flex;gap:22px;width:max-content;padding:18px 0;animation:lane 60s linear infinite}.lane.b{animation-direction:reverse;animation-duration:70s}
+.lane{display:flex;gap:22px;padding:26px 16px;overflow-x:auto;scrollbar-width:none;cursor:grab}
 @keyframes lane{to{transform:translateX(-50%)}}
 .lane a{flex:none;width:clamp(170px,26vw,300px);aspect-ratio:4/5;border:2px solid var(--red);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 22px 40px -26px rgba(60,40,20,.55);transition:transform .5s}
 .lane a:nth-child(odd){transform:rotate(-3deg) translateY(10px)}.lane a:nth-child(even){transform:rotate(2.5deg)}
@@ -390,6 +390,16 @@ const REEL_A=[['wrist','permanent'],['m-halo-heart','memorial'],['chain-clover',
 const REEL_B=[['m-heart-bracelet','memorial'],['chain-bezel','permanent'],['m-cz-studs','memorial'],['stall','find-us'],['m-bird','memorial'],['x-padlock-bracelet','memorial'],['strung-black','product-strung'],['m-halo-round','memorial'],['x-star-studs','memorial']];
 const lane=(id,arr)=>{const h=arr.map(([i,l])=>`<a href="#${l}"><img src="img/${i}.jpg" alt="" loading="lazy"></a>`).join('');$(id).innerHTML=h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ')};
 lane('#laneA',REEL_A);lane('#laneB',REEL_B);
+const drift=(el,speed)=>{let pos=0,paused=false,t,started=false;const half=()=>el.scrollWidth/2;
+ const stop=()=>{paused=true;clearTimeout(t)},go=()=>{clearTimeout(t);t=setTimeout(()=>{pos=el.scrollLeft;paused=false},1200)};
+ ['pointerdown','touchstart'].forEach(e=>el.addEventListener(e,stop,{passive:true}));
+ ['pointerup','pointercancel','touchend','mouseleave'].forEach(e=>el.addEventListener(e,go,{passive:true}));
+ el.addEventListener('wheel',()=>{stop();go()},{passive:true});
+ el.addEventListener('scroll',()=>{if(!paused)return;const h=half();if(h<10)return;if(el.scrollLeft>=h)el.scrollLeft-=h;else if(el.scrollLeft<=0)el.scrollLeft+=h},{passive:true});
+ const step=()=>{const h=half();if(h>10){if(!started){pos=speed<0?h:0;el.scrollLeft=pos;started=true}
+  if(!paused&&!matchMedia('(prefers-reduced-motion:reduce)').matches){pos+=speed;if(pos>=h)pos-=h;if(pos<=0)pos+=h;el.scrollLeft=pos}}
+  requestAnimationFrame(step)};requestAnimationFrame(step)};
+drift($('#laneA'),.6);drift($('#laneB'),-.5);drift($('#campaign'),.5);
 $('#rings').innerHTML=[...MORE_DESIGNS,...RINGS].map(r=>`<img class="rv" src="img/${r[0]}.jpg" alt="${r[1]}" loading="lazy">`).join('');
 $('#memOpts').innerHTML=MEM.map(m=>`<details><summary>${m[0]}</summary><p>${m[1]}</p></details>`).join('');
 $('#memSteps').innerHTML=MSTEPS.map((m,i)=>`<div class="rv"><b>${i+1}</b><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
