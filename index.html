@@ -128,8 +128,8 @@ nav.main{display:flex;gap:22px;margin-left:auto;font:600 14px 'Neue Haas Grotesk
 <style>
 .reel{padding:90px 0 70px;overflow:hidden}
 .lane{padding:26px 0}
-@keyframes lane{to{transform:translateX(-50%)}}
-.lane a{flex:none;width:clamp(170px,26vw,300px);aspect-ratio:4/5;border:2px solid var(--red);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 22px 40px -26px rgba(60,40,20,.55);transition:transform .5s}
+.lane.b a{width:clamp(250px,46vw,400px);aspect-ratio:4/3}
+.lane a{flex:none;width:clamp(150px,30vw,260px);aspect-ratio:4/5;border:2px solid var(--red);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 22px 40px -26px rgba(60,40,20,.55);transition:transform .5s}
 .lane a:nth-child(odd){transform:rotate(-3deg) translateY(10px)}.lane a:nth-child(even){transform:rotate(2.5deg)}
 .lane img{width:100%;height:100%;object-fit:cover}
 </style>
@@ -390,17 +390,18 @@ const REEL_A=[['wrist','permanent'],['m-halo-heart','memorial'],['chain-clover',
 const REEL_B=[['m-heart-bracelet','memorial'],['chain-bezel','permanent'],['m-cz-studs','memorial'],['stall','find-us'],['m-bird','memorial'],['x-padlock-bracelet','memorial'],['strung-black','product-strung'],['m-halo-round','memorial'],['x-star-studs','memorial']];
 const lane=(id,arr)=>{const h=arr.map(([i,l])=>`<a href="#${l}"><img src="img/${i}.jpg" alt="" loading="lazy"></a>`).join('');$(id).innerHTML='<div class="trk">'+h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ')+'</div>'};
 lane('#laneA',REEL_A);lane('#laneB',REEL_B);
-const drift=(box,speed)=>{const trk=box.firstElementChild;let x=0,drag=false,sx=0,x0=0,moved=0,last=performance.now(),hold=0;
+const drift=(box,speed)=>{const trk=box.firstElementChild;let x=0,v=-speed,drag=false,sx=0,x0=0,moved=0,lx=0,lt=0,dv=0,last=performance.now();
  const rm=matchMedia('(prefers-reduced-motion:reduce)');
- box.addEventListener('pointerdown',e=>{drag=true;moved=0;sx=e.clientX;x0=x;try{box.setPointerCapture(e.pointerId)}catch(_){}});
- box.addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-sx;moved=Math.max(moved,Math.abs(d));x=x0+d});
- const up=()=>{if(drag){drag=false;hold=performance.now()+900}};
+ box.addEventListener('pointerdown',e=>{drag=true;moved=0;sx=lx=e.clientX;lt=performance.now();x0=x;dv=0;try{box.setPointerCapture(e.pointerId)}catch(_){}});
+ box.addEventListener('pointermove',e=>{if(!drag)return;const now=performance.now(),d=e.clientX-sx;moved=Math.max(moved,Math.abs(d));x=x0+d;const dt=Math.max(1,now-lt);dv=.7*dv+.3*((e.clientX-lx)/dt*16.67);lx=e.clientX;lt=now});
+ const up=()=>{if(drag){drag=false;v=Math.max(-60,Math.min(60,dv))}};
  ['pointerup','pointercancel','lostpointercapture'].forEach(n=>box.addEventListener(n,up));
  box.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true);
- const step=t=>{const dt=Math.min(48,t-last);last=t;const W=trk.scrollWidth/2;
-  if(W>10){if(!drag&&t>hold&&!rm.matches)x-=speed*dt/16.67;x=((x%W)-W)%W;trk.style.transform=`translate3d(${x.toFixed(2)}px,0,0)`}
+ const step=t=>{const k=Math.min(3,(t-last)/16.67);last=t;const W=trk.scrollWidth/2;
+  if(W>10){if(!drag){const target=rm.matches?0:-speed;v+=(target-v)*Math.min(1,.06*k);x+=v*k}
+   x=((x%W)-W)%W;trk.style.transform=`translate3d(${x.toFixed(2)}px,0,0)`}
   requestAnimationFrame(step)};requestAnimationFrame(step)};
-drift($('#laneA'),.6);drift($('#laneB'),-.5);drift($('#campaign'),.5);
+drift($('#laneA'),1.4);drift($('#laneB'),-1.2);drift($('#campaign'),1.1);
 $('#rings').innerHTML=[...MORE_DESIGNS,...RINGS].map(r=>`<img class="rv" src="img/${r[0]}.jpg" alt="${r[1]}" loading="lazy">`).join('');
 $('#memOpts').innerHTML=MEM.map(m=>`<details><summary>${m[0]}</summary><p>${m[1]}</p></details>`).join('');
 $('#memSteps').innerHTML=MSTEPS.map((m,i)=>`<div class="rv"><b>${i+1}</b><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
