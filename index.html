@@ -401,7 +401,7 @@ const drift=(box,speed)=>{const trk=box.firstElementChild;let x=0,v=-speed,drag=
   if(W>10){if(!drag){const target=rm.matches?0:-speed;v+=(target-v)*Math.min(1,.06*k);x+=v*k}
    x=((x%W)-W)%W;trk.style.transform=`translate3d(${x.toFixed(2)}px,0,0)`}
   requestAnimationFrame(step)};requestAnimationFrame(step)};
-drift($('#laneA'),1.4);drift($('#laneB'),-1.2);drift($('#campaign'),1.1);
+drift($('#laneA'),1);drift($('#laneB'),-.85);drift($('#campaign'),.8);
 $('#rings').innerHTML=[...MORE_DESIGNS,...RINGS].map(r=>`<img class="rv" src="img/${r[0]}.jpg" alt="${r[1]}" loading="lazy">`).join('');
 $('#memOpts').innerHTML=MEM.map(m=>`<details><summary>${m[0]}</summary><p>${m[1]}</p></details>`).join('');
 $('#memSteps').innerHTML=MSTEPS.map((m,i)=>`<div class="rv"><b>${i+1}</b><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
