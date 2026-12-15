@@ -105,7 +105,7 @@ nav.main{display:flex;gap:22px;margin-left:auto;font:600 14px 'Neue Haas Grotesk
 <div class="svc">
  <a class="rv" href="#permanent"><figure><img src="img/rings.jpg" alt=""></figure><div><span>Welded on in minutes</span><h3>Permanent jewellery</h3></div></a>
  <a class="rv" href="#engraving"><figure><img src="img/chain-clover.jpg" alt=""></figure><div><span>Names, dates, handwriting</span><h3>Engraving &amp; personalisation</h3></div></a>
- <a class="rv" href="#memorial"><figure><img src="img/m-bird.jpg" alt=""></figure><div><span>Keep them close</span><h3>Memorial &amp; ashes</h3></div></a>
+ <a class="rv" href="#memorial"><figure style="display:grid;place-items:center;background:var(--sand)"><svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="var(--red)" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></figure><div><span>Keep them close</span><h3>Memorial &amp; ashes</h3></div></a>
  <a class="rv" href="#parties"><figure><img src="img/stall.jpg" alt=""></figure><div><span>Hen dos, birthdays, teams</span><h3>Parties &amp; events</h3></div></a>
 </div></div>
 <style>
@@ -318,7 +318,7 @@ const gbp=n=>'£'+(Math.round(n*100)/100).toFixed(2).replace('.00','');
 const PROMOS=['New: STRUNG personalised keyrings','Premium chains back in stock','Free UK delivery over £60','Gift vouchers sent instantly','Book your Christmas welding now','Engraving while you wait'];
 const NAV=[['home','Home'],['permanent','Permanent'],['engraving','Engraving'],['memorial','Memorial'],['shop','Shop'],['parties','Parties'],['vouchers','Vouchers'],['book','Book']];
 const MORE=[['find-us','Where to find us'],['repairs','Repairs & aftercare'],['about','About us'],['faqs','FAQs'],['contact','Contact'],['policies','Policies & terms']];
-const CAMPAIGN=[['iv','No beige.<br>No boring<i>.</i>','Just jewellery with personality','wrist'],['rd','These chains are stun, hun<i>.</i>','Premium chains back in stock','chain-clover'],['sd','Tinsel is temporary. This sparkle isn\'t<i>.</i>','Restocked just in time for Christmas','m-halo-heart'],['iv','Come as you are, leave with jewellery<i>.</i>','(We don\'t care if you didn\'t shave your legs)','rings'],['rd','I\'ve made worse decisions with more money<i>.</i>','Permanent jewellery. Money well spent','m-emerald'],['sd','Can\'t be arsed with fiddly clasps<i>?</i>','Get welded instead','chain-bezel']];
+const CAMPAIGN=[['iv','No beige.<br>No boring<i>.</i>','Just jewellery with personality','wrist'],['rd','These chains are stun, hun<i>.</i>','Premium chains back in stock','chain-clover'],['sd','Tinsel is temporary. This sparkle isn\'t<i>.</i>','Restocked just in time for Christmas','chain-bezel'],['iv','Come as you are, leave with jewellery<i>.</i>','(We don\'t care if you didn\'t shave your legs)','rings'],['rd','I\'ve made worse decisions with more money<i>.</i>','Permanent jewellery. Money well spent','tattoo'],['sd','Can\'t be arsed with fiddly clasps<i>?</i>','Get welded instead','stall']];
 const CHAINS=[
  {n:'Clover',cat:'Sparkle',img:'chain-clover',m:'Silver · Gold-filled',p:55},
  {n:'Bezel',cat:'Sparkle',img:'chain-bezel',m:'Silver · Gold-filled',p:50},
@@ -381,13 +381,13 @@ $('#chainF').onclick=e=>{if(e.target.tagName=='BUTTON'){cf=e.target.textContent;
 $('#ptable').innerHTML=PRICES.map(r=>`<tr><td><b>${r[0]}</b></td>${r.slice(1).map(v=>`<td>from ${gbp(v)}</td>`).join('')}</tr>`).join('');
 const gal=['wrist','rings','chain-bezel','tattoo','stall','chain-clover'];
 $('#galP').innerHTML=gal.map(g=>`<img class="rv" src="img/${g}.jpg" alt="" loading="lazy">`).join('');
-$('#galE').innerHTML=['m-letters','chain-clover','m-halo-round'].map(g=>`<img class="rv" src="img/${g}.jpg" alt="" loading="lazy">`).join('')+'<p class="note">Engraving photos from Evermore\'s Instagram will go here.</p>';
+$('#galE').innerHTML=['chain-clover','chain-bezel'].map(g=>`<img class="rv" src="img/${g}.jpg" alt="" loading="lazy">`).join('')+'<p class="note">Engraving photos from Evermore\'s Instagram will go here.</p>';
 const card=p=>`<a class="card prod" href="#product-${p.id}" style="text-decoration:none">${sw(p)}<div class="t"><p class="note" style="margin:0">${p.cat}</p><h3 style="font-size:18px">${p.n}</h3><span class="price">${p.chain?'from ':''}${gbp(p.p)}</span></div></a>`;
 $('#memGrid').innerHTML=MEMP.map(card).join('');
 $('#memT').innerHTML=MEMP.filter(p=>p.chain).map(p=>`<tr><td>${p.n.replace(' memorial pendant','').replace(' memorial piece','')}</td><td style="text-align:right"><b>${gbp(p.p)}</b></td></tr>`).join('');
 $('#chainInfo').innerHTML=[['c-curb','Diamond cut curb, 1.5mm'],['c-rope','Diamond cut Singapore rope, 1.5mm']].map(c=>`<figure style="margin:0 0 18px"><img src="img/${c[0]}.jpg" alt="${c[1]} chain, 925 sterling silver, 18 inch" loading="lazy" style="border:1px solid var(--line)"><figcaption class="note">${c[1]} · +£30</figcaption></figure>`).join('');
-const REEL_A=[['wrist','permanent'],['m-halo-heart','memorial'],['chain-clover','permanent'],['m-letters','engraving'],['rings','permanent'],['m-paw-pendant','memorial'],['strung-red','product-strung'],['m-emerald','memorial'],['tattoo','permanent']];
-const REEL_B=[['m-heart-bracelet','memorial'],['chain-bezel','permanent'],['m-cz-studs','memorial'],['stall','find-us'],['m-bird','memorial'],['x-padlock-bracelet','memorial'],['strung-black','product-strung'],['m-halo-round','memorial'],['x-star-studs','memorial']];
+const REEL_A=[['wrist','permanent'],['chain-clover','permanent'],['strung-red','product-strung'],['rings','permanent'],['stall','find-us'],['tattoo','permanent'],['chain-bezel','permanent']];
+const REEL_B=[['chain-bezel','permanent'],['strung-black','product-strung'],['tattoo','permanent'],['wrist','permanent'],['stall','find-us'],['rings','permanent'],['chain-clover','permanent']];
 const lane=(id,arr)=>{const h=arr.map(([i,l])=>`<a href="#${l}"><img src="img/${i}.jpg" alt="" loading="lazy"></a>`).join('');$(id).innerHTML='<div class="trk">'+h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ')+'</div>'};
 lane('#laneA',REEL_A);lane('#laneB',REEL_B);
 const drift=(box,speed)=>{const trk=box.firstElementChild;let x=0,v=-speed,drag=false,sx=0,x0=0,moved=0,lx=0,lt=0,dv=0,last=performance.now();
@@ -419,7 +419,7 @@ $('#ig').innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-f
 // shop
 let sf='All';
 function drawShop(){const cats=['All',...new Set(PRODUCTS.map(p=>p.cat))];$('#shopF').innerHTML=cats.map(c=>`<button class="${c==sf?'on':''}">${c}</button>`).join('');
- $('#prods').innerHTML=PRODUCTS.filter(p=>sf=='All'||p.cat==sf).map(card).join('')}
+ $('#prods').innerHTML=PRODUCTS.filter(p=>sf=='All'?p.cat!='Memorial':p.cat==sf).map(card).join('')}
 $('#shopF').onclick=e=>{if(e.target.tagName=='BUTTON'){sf=e.target.textContent;drawShop()}};drawShop();
 function drawProduct(id){const p=PRODUCTS.find(x=>x.id==id);if(!p)return false;
  $('#pdv').innerHTML=`<a href="#shop" class="note">← Back to shop</a><div class="pd" style="margin-top:20px"><div>${p.ph?`<img src="img/${p.ph}.jpg" alt="${p.n}" style="width:100%;max-height:640px;object-fit:cover">`:sw(p).replace('class="sw"','class="sw" style="height:min(70vh,520px);border-radius:0;background:linear-gradient(135deg,'+p.c[0]+','+p.c[1]+')"')}</div>
